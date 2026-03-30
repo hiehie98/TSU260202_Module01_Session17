@@ -1,0 +1,47 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.cal {
+    width: 500px;
+    border: 2px solid #4C90FE;
+    display: flex;
+    flex-direction: column;
+}
+
+.screen {
+    height: 80px;
+    border: 2px solid #DDDDDD;
+    margin: 20px;   
+}
+
+.form {
+    width: 100%;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(5, 70px);
+    gap: 20px;
+}
+
+.form .btn {
+    background-color: #F9F9F9;
+    border: 1px solid #DDDDDD;
+    border-radius: 5px;
+    font-size: 20px;
+}
+
+.form .btn8 {
+    grid-row-start: 2;
+    grid-row-end: 6;
+    grid-column-start: 4;
+    grid-column-end: 5;
+    background-color: #4C90FE;
+    color: white;
+}
+
+.form .btn-cal {
+    background-color: #DDDDDD;
+}

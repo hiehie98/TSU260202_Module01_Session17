@@ -1,0 +1,31 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    height: 100vh;
+}
+.square {
+    display: flex;
+    gap: 20px;
+
+}
+.square .box{
+    width: 300px;
+    height: 300px;
+    border: 2px solid black;
+}
+
+.square .yellow{
+    background-color: yellow;
+}
+
+.square .green{
+    background-color: green;
+}
+
+.square .grey{
+    background-color: grey;
+}
